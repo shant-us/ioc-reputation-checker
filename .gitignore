@@ -1,0 +1,4 @@
+__pycache__/
+results.csv
+.env
+.DS_Store
